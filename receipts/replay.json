@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-05",
+  "environment": "Windows x86_64, Lean 4.33.1",
+  "checkout": "bb5a43d669ceba4121375fb927f83a65d35b8f3d",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "dependencies": "Copied pinned dependency and build caches into a separate clone after network download stalled.",
+  "commands": ["lake build", "lake env lean Audit.lean"],
+  "exit_code": 0,
+  "axioms": {
+    "KlineA005563.prime_gap": ["propext", "Classical.choice", "Quot.sound"],
+    "KlineA005563.sieve_equiv": ["propext", "Classical.choice", "Quot.sound"],
+    "KlineA005563.sieve_conjecture": ["propext", "Classical.choice", "Quot.sound"]
+  }
+}
