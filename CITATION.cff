@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the versioned repository."
+title: "An elementary proof of Kline's sieve conjecture for OEIS A005563"
+type: software
+version: 1.0.0
+url: "https://github.com/kumoricc1222/oeis-a005563-kline-proof/tree/v1.0.0"
+authors:
+  - name: "kumoricc1222"
