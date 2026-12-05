@@ -5,7 +5,7 @@ Install Git, elan, and a working C toolchain if required by your platform. From 
 ```sh
 git clone https://github.com/kumoricc1222/oeis-a005563-kline-proof.git
 cd oeis-a005563-kline-proof
-git checkout v1.0.0
+git checkout bb5a43d
 lake exe cache get
 lake build
 lake env lean Audit.lean
